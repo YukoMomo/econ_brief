@@ -1,27 +1,135 @@
 {
-  "date_kst": "2026-11-27",
-  "generated_at_kst": "2026-11-28T13:01:20.024043+09:00",
+  "date_kst": "2026-11-28",
+  "generated_at_kst": "2026-11-29T12:06:52.698043+09:00",
   "clusters": [
     {
-      "rep_title": "홈플러스, 두 번째 임시휴업...인수 준비 작업 착수",
+      "rep_title": "“삼성전자 4만원까지 떨어질수도”…‘섬뜩한 전망’ 나왔다",
       "items": [
         {
-          "title": "홈플러스, 두 번째 임시휴업...인수 준비 작업 착수",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMVDg5VDNZN3VGQnZsT0RDcHBYRmJyZkxYS3ZsMmRNOC0wNmNJc3l6NEd1QkxnSWJuc19aQmZ0d3dIYnE3TTZGWUlSckotZFBQakpKN2RUdEgwUDV3Z2c?oc=5",
-          "published_kst": "2026-11-27T23:04:00+09:00"
+          "title": "“삼성전자 4만원까지 떨어질수도”…‘섬뜩한 전망’ 나왔다",
+          "source": "문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53b1FOZkZwZFVPZnFmREF5QmlvWGtGTC05ZHpMa0lrSEpsZ0sxVmFGZVFfWFk5Z2hURENlZ3N4aFd3aGViR01JaUMtOG9VTHR5?oc=5",
+          "published_kst": "2026-11-28T20:48:34+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "미래항공기술센터 개소…강원도 드론 산업 박차",
+      "rep_title": "구글, 벨기에서 무허가 데이터센터 건설 강행하다 중단 명령",
       "items": [
         {
-          "title": "미래항공기술센터 개소…강원도 드론 산업 박차",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQThwbjhza3l2WnYxSjJPbnpFVXNKLUZBdkswTVd4ODk5UnlRTlNyMnZySjZGUkVYSWRFaUdocmxOTWFwT2R2enF0bDRWWFRfVml5ZnFiVl8zMnNUS016LXFwWDkxdw?oc=5",
-          "published_kst": "2026-11-27T22:06:00+09:00"
+          "title": "구글, 벨기에서 무허가 데이터센터 건설 강행하다 중단 명령",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dWtVTGxmQnVMdXdJcW9JMGVtTTZqNzJ4cnRWZkp3T2lSWWEyMGxhOU1IbExTNHdnR3ExRWRGTk5RTklGRjB5aWhFQzhVRVhQYURRQUYzckl6R0t6NlgxNnpGaDNfNkJIN0w4SkJnWlB4Rkxn0gF0QVVfeXFMTTRGellpcGlGX1BHaTJNV1B5YVR3WEdhUGJ2U2RkUjVsU1VRTlZjSGpRN1k2R2lDS1lkZEI0SGw4SGJaX3d3bkVRcE5HV3d3a0lVSEY2VWJ0TU9LTlM1MzdxNnFWUnJ4OThOekJJWkFHOGNuME0?oc=5",
+          "published_kst": "2026-11-28T19:38:14+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "[인터뷰] \"미 정쟁 소재 된 젠슨 황\"…김광석 교수가 짚은 세 가지 쟁점",
+      "items": [
+        {
+          "title": "[인터뷰] \"미 정쟁 소재 된 젠슨 황\"…김광석 교수가 짚은 세 가지 쟁점",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01Z1hqWW5HWldEdklfMVJVRTYtcWRtMUIxZW91eUg4Z3QtdDlqYzhTSEhqbk5WRWNZb09JRXVZR3RDRlpKM0NYY2I0Y0wzdzhmUGRrUQ?oc=5",
+          "published_kst": "2026-11-28T19:15:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "‘창사 첫 파업’ 포스코, 5개월 진통 끝 임금 교섭 타결… 기본급 2.6% 인상",
+      "items": [
+        {
+          "title": "‘창사 첫 파업’ 포스코, 5개월 진통 끝 임금 교섭 타결… 기본급 2.6% 인상",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVQtNUIxVnFETzBDV3RuZGJsWi1tZWdtSkZxcHU2eEVjQnM0MWxrMlB2b1BSQzE2Z2J5Wk1jNHJOOWp5Mmt5SUN4OEs4R1VhbThVU2tPSl9mYUhWZW1COE5fZkRDQ3JUUjlGcHhrQjd5WVl5UnI3LWJPWTUwckJCeg?oc=5",
+          "published_kst": "2026-11-28T18:09:52+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "韓총리, 삼성·SK하이닉스에 \"내년 신입 더 뽑아달라\"",
+      "items": [
+        {
+          "title": "韓총리, 삼성·SK하이닉스에 \"내년 신입 더 뽑아달라\"",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94YWZSVG0zaEpEczAwcDNERlNNdzJ5SnNYM0dVVEJYX3VEN2N6MFVISjlKUjFmTkdaRi1IX3pLZDhwQm12LUhLQVlTUGU1MTdPLXNfcHhlS0hCNnpOUjlHU0JLR3Z6RFZlYlNxT2hjUVE?oc=5",
+          "published_kst": "2026-11-28T17:56:27+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "300만원 육박하던 하이닉스가 111만원…결국 꺼낸 '승부수' [분석+]",
+      "items": [
+        {
+          "title": "300만원 육박하던 하이닉스가 111만원…결국 꺼낸 '승부수' [분석+]",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WVFVxbkhSem9jM0VROERfdDZRMGRqUlBOeldDcVM3ZU91VVpzQ2hCbTMyajFPV2JZT2NLLVBwZk9oNzgxal9ZYWFLeVcwV0VINmFVUmVHS01ldw?oc=5",
+          "published_kst": "2026-11-28T17:41:02+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "“참으면서 진행했는데 갑자기”…생방 중 눈물 쏟은 주식전문가, 왜?",
+      "items": [
+        {
+          "title": "“참으면서 진행했는데 갑자기”…생방 중 눈물 쏟은 주식전문가, 왜?",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsc3RFZUlwcTRKbWEzRU9KRFRWbmlST3Mxa3NuYjdXTUhNYkltWWtfSkJXWC0yQ2l2OEx2V2IxWTZCQ0p2bWtHMkI1RGVWUVFGOHc?oc=5",
+          "published_kst": "2026-11-28T16:21:18+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "“한국보다 싸다“…日 대마도 몰려간 ’스시자로 원정대’",
+      "items": [
+        {
+          "title": "“한국보다 싸다“…日 대마도 몰려간 ’스시자로 원정대’",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1U1VBUk1yRkR1cE4zWHJRSGs1X3RxWEdWb3Y0SF96QmE4TVlLVTdOWVRBQnpqN2NpbkdnS3NLWDhQOGxzWGFxT0FXYm5OVGp3a1RrZHA2cTZzVlJ2d25IamJyRml1T3c?oc=5",
+          "published_kst": "2026-11-28T15:32:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "[속보]“재건축하다 쫓겨날 판”…분당 2만4000여가구 재초환 부활에 뿔났다…폐지요구 집단성명",
+      "items": [
+        {
+          "title": "[속보]“재건축하다 쫓겨날 판”…분당 2만4000여가구 재초환 부활에 뿔났다…폐지요구 집단성명",
+          "source": "문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QMC12V0pjSGpHMnB3UzFqOEw0RDJmcm1jeldUUHNQd0F0ck5PSlJDaVRaM2IzLXNGd1A2bF9mdWJlQm53VjFybEU4Q0Nremc0?oc=5",
+          "published_kst": "2026-11-28T15:29:16+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "日자민당 \"고령자 기준 65세에서 70·75세로 상향 검토\"",
+      "items": [
+        {
+          "title": "日자민당 \"고령자 기준 65세에서 70·75세로 상향 검토\"",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95cU92elF3QXpsRFZxVTlualNXWU1QN3g5UGdSeHBfYXktTnBVRW04WV8tQUEtc3ZkZ1k0UUd6VDZuV0lIXzVKdXZJZlFoOUlkdjRuaDMxaG1xREF1X192bzlfa2VsQ0Jmcnl6UTJjQkdad1o30gF0QVVfeXFMTlMzZVZSeG9LQWFQYTJUVXpkMGN1Yl9VME9HZzJpaXNOMEtxLU5KWU9PSGtvWmEwWE5jQ1dPLUJDMU5UTXRZUkcyZ19vTDB6SzFOM19HaGNnOVRtRlJUaXdUczRBNjNKV3E5OWpTTnFscWpXOWY?oc=5",
+          "published_kst": "2026-11-28T14:29:18+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "실적 부진 질책한 이해욱 DL 회장…설계실 직원 400명 심야 호출",
+      "items": [
+        {
+          "title": "실적 부진 질책한 이해욱 DL 회장…설계실 직원 400명 심야 호출",
+          "source": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hZ3I5aF9tYjJNMnF2Wi1NcUZfVmJIeE5KZ2VBM3RCY2ZINy01THY4SGtYWGYzckRwd2RoOTZMZlFOSk10d3N2SXRveTVtbG9VMU9xUmRVZnBOV0U?oc=5",
+          "published_kst": "2026-11-28T14:22:55+09:00"
         }
       ],
       "score": 1.5
@@ -33,211 +141,103 @@
           "title": "개인정보 유출신고 10월까지 1019건…긴급 대응체계 가동",
           "source": "대한민국 정책브리핑",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KM28zQWN3elVWX052RmZBbVF5ZnVuWmc2a24wZmw0X0ZDOUFZTEttMXlJa3gySFNyXzhyZ2Eya2ZXc2F4Zk5NRWtleE1DemxwQzJSdXgzQzN0Y0h6Snp4RWduYzNhbFlUZlFNNA?oc=5",
-          "published_kst": "2026-11-27T21:19:40+09:00"
+          "published_kst": "2026-11-28T13:31:04+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "SK하이닉스, 자사주 일일 매수 주문량 2배로…주주가치 제고",
+      "rep_title": "아파트 매매 계약 칼같이 딱 14.9억 맞췄는데…“주담대는 왜 4억만?”",
       "items": [
         {
-          "title": "SK하이닉스, 자사주 일일 매수 주문량 2배로…주주가치 제고",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00SG5MbVVoeUVXU3YwRnJWdGdHUm4xTm1oOW5MU0hYVU1VMG83WE5wM2lxdGhUOFpkWmFxd0ZWeVYxcWlxYXRPYVRMSkV0b0x2dWQ3QUh0QktZYWfSAWBBVV95cUxQMURjWllvS1l6dXpwbzBRVHFnUDlyZlotcGFwSzhFbnR5SW5tQ1N6Y3ItX283cl92N1ROMEIwS3RBU2E1Z2U1MF9TdWJtLUVmUTFLSmwtMGppUDdMWUFhaDA?oc=5",
-          "published_kst": "2026-11-27T20:26:03+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "국민연금 적립금 석 달 만에 202조 원↓…1~3분기 수익률 13%",
-      "items": [
-        {
-          "title": "국민연금 적립금 석 달 만에 202조 원↓…1~3분기 수익률 13%",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZN00yRURyY1lYMGdqUFFYUnVJTGFjcmM2bkxSTnNnR0NCRlBmTTlZQmVxc09Sd0RPeWdUd0xsRnp5a0o1b1gtSWtWT0NTMlo3cFZlODJiTHlDQ3M?oc=5",
-          "published_kst": "2026-11-27T20:26:00+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "코스피·코스닥 동반 급등…외국인 순매수",
-      "items": [
-        {
-          "title": "코스피·코스닥 동반 급등…외국인 순매수",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KWmpJNDZVZVBFWDBETjVpR0FaOXprVFdnSWtHSnFoOFBMQ2dMS2lNc01pQWtSeG5HUG5qa1AySVVtVGxrZHJkVG1fRTY2MTl0N3VPc2laMnVtTkk?oc=5",
-          "published_kst": "2026-11-27T19:44:00+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "공소청, 김범수 ‘SM 시세조종 혐의’ 상고 포기…무죄 확정",
-      "items": [
-        {
-          "title": "공소청, 김범수 ‘SM 시세조종 혐의’ 상고 포기…무죄 확정",
-          "source": "한겨레",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15S0J5elE5MmwzTnY3aUlocU55dU04aXdQdFpkVWE0eXU0anRPa2dDQlIzTkFEeGllVHhFZ2kyanpXLXY3OExKOGVrYm5VeEZORlJTRnBlUGtrcXlZa3ZMWDZEMVJSdEZqdkdISEVtbXFCZw?oc=5",
-          "published_kst": "2026-11-27T19:29:00+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "[채권-마감] 금리 급등…주가 급등·매파 금통위 재평가",
-      "items": [
-        {
-          "title": "[채권-마감] 금리 급등…주가 급등·매파 금통위 재평가",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mS2MwOC1TSVBidWtFZHpLZHRqZ0w5S1lKVmJ2LXVib2ZVV1p1cDNHX01kV09SYlJ5MjNrQ0o4bnRNblVxWThaVjdpQTkydkxEYjFsWVF0NTlfd3lhQ3hpTlhFLUJPTGpZN3owVWp4bmY?oc=5",
-          "published_kst": "2026-11-27T18:45:28+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "\"눈물 쏟고 고개 숙이고\"…코스피 반토막에 전문가들도 '충격'",
-      "items": [
-        {
-          "title": "\"눈물 쏟고 고개 숙이고\"…코스피 반토막에 전문가들도 '충격'",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVFBzQ2NXOWRKdEM0Z281Rm9PQk5mRVN4dmZMN1dVemFUbFpQaWI1OUpYYnI4ZTZNeFZpckxBdzFicFRhdWhaQV9FTEl2bjZKMGVlbk5COThldw?oc=5",
-          "published_kst": "2026-11-27T18:17:01+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "[단독] 이부진 아들, 고2때 엄마 성 따르기로 결심…“내 정체성은 엄마에게”",
-      "items": [
-        {
-          "title": "[단독] 이부진 아들, 고2때 엄마 성 따르기로 결심…“내 정체성은 엄마에게”",
+          "title": "아파트 매매 계약 칼같이 딱 14.9억 맞췄는데…“주담대는 왜 4억만?”",
           "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JWjJPTlVwLWRjT3RfZVJwdUliQ0dTbjBmR19WZXU2OExHdmxjSjM5dE41ckRjejZiU0N2UUlFX0QwNXZJcm1abVR3SGZXX2o4VHMzOA?oc=5",
-          "published_kst": "2026-11-27T17:50:03+09:00"
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91Vm1qQmF2ek96aTV4Q3lOWDA3VXVGUHZMMU1yQVVHSkhCdmw4TUFXTlBMRUZLTFIzb1p1cWpLVmpORUtmTG9TY0NFT0NVWnp6WVkwWkNWd1I?oc=5",
+          "published_kst": "2026-11-28T13:27:20+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "中 무역촉진위, 美 추가 관세안 비판 \"글로벌 공급망 교란\"",
+      "rep_title": "일론 머스크, 어린이들에게 스페이스X 주식 선물한다고?",
       "items": [
         {
-          "title": "中 무역촉진위, 美 추가 관세안 비판 \"글로벌 공급망 교란\"",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IYmo0Tm1tenM4d0lCeFlOMHlMWGdtS2pTV3hBQV9fUnBVX3NMN0I2Uk11N3BEeDBiRDlhd3g3SzZIaGRjYnRla2M4VFJ4Z0NRS0ZEYy1vZ0U3Z0R3Z1Fjd0NMN18xM28?oc=5",
-          "published_kst": "2026-11-27T17:49:00+09:00"
+          "title": "일론 머스크, 어린이들에게 스페이스X 주식 선물한다고?",
+          "source": "네이버페이 머니스토리",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01TGRwRjBady1sWjlwZnd5ZmhJV3RiVGgxS2FlTUxYVmlFSW1FdGpzRUVUY0NNaFNCQlRkT0hMN3hWaHBFclRLZVkyZjdncXJjVHpXcGlFOTY?oc=5",
+          "published_kst": "2026-11-28T13:05:12+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "씨티은행 측 \"증안펀드 최대 40조 원으로 커질 수도\" 전망",
+      "rep_title": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승",
       "items": [
         {
-          "title": "씨티은행 측 \"증안펀드 최대 40조 원으로 커질 수도\" 전망",
-          "source": "MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdnNVdUhUcWZwbTc5bFQzTzlpQVY2SmtMWmxsZU15dzhuVGFlYjRWQzBKSURQcFl5V0VWOWE4ZmdjcGtvUk5RWUFWM2w0ckRRV2o4ai1XdjJESjIzdFduU085dVdVQTQyMi1HX2lRRXY5QV800gF0QVVfeXFMTi13NnZ3azY1ZTIzbExLN281QkwzemJYbVFyWE9LelpWNXpMYlpCbTlXbk1tcTdTMFM3cThycHVEVXpzc3FVTFhBQUF6RW9Oa2o0aFFCUGp1QTRoMEs0eGFnREJ3bVozZm1Bbm9FZ3hqZHlnRGI?oc=5",
-          "published_kst": "2026-11-27T17:32:26+09:00"
+          "title": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktmekZYMldHX2dqZ2lody0tb2VxVmpna3BLZE14U0lLaE9EMTF4WUh3YmdZejhWcTZnVG50SW81eHNyVnJaV09UYXBzN3ExWVp1empjNkRsOW5QZEFmMHFzZllLajZ6VGtwNlMwcjc2ZGk5a0RMdDFmYl9tTjR6TA?oc=5",
+          "published_kst": "2026-11-28T10:06:42+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "삼성SDI, '역대 최대' ESS 정부계약 63% 수주",
+      "rep_title": "S&P, 프랑스 신용 등급 전망 ‘부정적’…재정 적자·정치 갈등 우려",
       "items": [
         {
-          "title": "삼성SDI, '역대 최대' ESS 정부계약 63% 수주",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95cVY4eXFBX25VTXE2X05SY1VSM1l5NmxBZGNQdDV5NG4zYTNaa241STg5SUIyQVJhbU1Xai1Qd1pPYXAydC1iNnhYZkhkTEhXWkZYSnV3cUliZw?oc=5",
-          "published_kst": "2026-11-27T17:28:11+09:00"
+          "title": "S&P, 프랑스 신용 등급 전망 ‘부정적’…재정 적자·정치 갈등 우려",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnNvWlI1dWpHcGRqSkxSSlEtVFpBTTBlWUJFd2dySnFTRjNvZndUQzd1Q0NTelp6SUJQeDBscEw4cXBwMmdzMll0LVFacVlXcDQ5MWljSG1reENKeXRRZGhjZGUtcFhkNW1MMldxZS04aWRXaHJ5eG1SZGlVcUZLTncwcmk0QmNDdW80eUlOSE8zNnJRYXVEWWhBajNlZw?oc=5",
+          "published_kst": "2026-11-28T09:49:37+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "산업부 장관 \"노동특례는 첨단산업 연구개발 한정\"",
+      "rep_title": "[외환] 글로벌 달러 강세에도 하락…얇은 장서 월말 네고",
       "items": [
         {
-          "title": "산업부 장관 \"노동특례는 첨단산업 연구개발 한정\"",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLU0stVjJ2ZldISy1GaWEtVVVpTC1SbFpVbEFrR3pSbVZoRlVtdFFiX044YVhIYnVQMjhlY0tSd2ZXY3pOVDZ0eTFRaXlYYVlZeXhLOHp6Y05QNUI5b1VYX3JneWtqRjBETkJQZ3RqZkVodTVvLWc?oc=5",
-          "published_kst": "2026-11-27T16:27:00+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "정부는 왜 김용범 메리츠금융지주 부회장에게 자본시장 개혁을 맡겼을까?",
-      "items": [
-        {
-          "title": "정부는 왜 김용범 메리츠금융지주 부회장에게 자본시장 개혁을 맡겼을까?",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1od2M1a0VqQjdpZHZILWVacTEtWl9rOWhVUEUyOVY3MFZTeWdHc0g2NEh5T1BlREZNWVhlREZobzREVlViaE9HUDY2c3RKeWl4ODRTd2pXUFhiZw?oc=5",
-          "published_kst": "2026-11-27T16:16:57+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "SK·포스코 등 6개 기업, 공정위 상생협력 모범기업 표창",
-      "items": [
-        {
-          "title": "SK·포스코 등 6개 기업, 공정위 상생협력 모범기업 표창",
+          "title": "[외환] 글로벌 달러 강세에도 하락…얇은 장서 월말 네고",
           "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RRjVwWE1mZldEUTc3N0ItSFRJWVFqa0h6ZXdINFU4SXc3U1BEbVpuOVVjSm5ENWVPMEl3RUhZZ0NybThXVjVSbGZ2LXVFN2k0Mk16S0JRSTlGMTVWd09XS3dieDlwSmdIaEh1QTdEcVo?oc=5",
-          "published_kst": "2026-11-27T15:00:10+09:00"
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUkFlMlVyVjR2TWZEMm5QcjQ1ZFRLcDJjOVNxMXZaTzBaRGNzQlJwZ3IwR0ExdTJ0eklpbFdrVTRNSXY2b1ZmRUY5cEJia3FWSlU3SWdLV1dTd3pHZzhvd0ZEcWZKUFpMNzJ6eVBxdDjSAXRBVV95cUxQNzl1UVUzQ3gwQ2lrNV93dVVnVVZIWDZ6Z3VIRXlRRDd3WkdMaHhJUzM1WTBmRGw2VGQ0OVNDb2EzMlJEeGVnN1ZRWGh1c2dOdXk1RlVkX3JUY2xRSGFrS294bWVFZWQ5WGRrYnV2cnRCQXEtTA?oc=5",
+          "published_kst": "2026-11-28T09:27:54+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "산업연구원 \"쏠림 줄이려면 초과세수 비반도체에 투입해야\"",
+      "rep_title": "알림마당",
       "items": [
         {
-          "title": "산업연구원 \"쏠림 줄이려면 초과세수 비반도체에 투입해야\"",
-          "source": "한국무역협회-KITA.NET",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYWxJNzQ5RGxkZWZyNVZvZTZmaE83RG5tYnlpYjVTaFlGUmxONFpyRmhDSUtCOFhZTXdZNWhpSFhsYlAtd2xQRkRZdlRxR3VCMG8zQVFuZmtBLXRRRlYzaHdZTHZrcHZwaDJacGhIQmFyenlCLVlXUXl5V3lkWi0yeGd1bEhpNURVOS0wYWdOZnQ0N1R4ckdMOExTSVBacWtTZGlBZG9LUkdiZHVRVFZTMW5zdElkeFNkVjVOQnlIdlEyUnBMRm10WUFTWXZTMjktcENvb0Jn?oc=5",
-          "published_kst": "2026-11-27T14:51:55+09:00"
+          "title": "알림마당",
+          "source": "금융위원회",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZnV4T2RWd3VnZzBjRVItY2l5TGRyYzBYdlRSendsZ2FGZ0dLU2ZDbU1LWUJhNks2X3liQzZMbDA4Mk1xWUp5NTB0MHpOLVdhZ19haVZZWWZmVVZ6bEFsbHlORHlUSElYeV9rak1teWtxMTQydkZYSjlIZ3hpQlRQTnR2SGktWVNYaG5MSFdLdW5DcjVpenBRY2xzd24wekNUcmw1MQ?oc=5",
+          "published_kst": "2026-11-28T09:18:47+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "양산 코앞인데 “아직 걷고 대화하는 수준”… 中 샤오펑이 밝힌 상용화 난관",
+      "rep_title": "\"현대차 70만원일 때 더 팔걸\"…김구라도 '한숨' 쉰 이유",
       "items": [
         {
-          "title": "양산 코앞인데 “아직 걷고 대화하는 수준”… 中 샤오펑이 밝힌 상용화 난관",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNclZlVGFYdUI5c1puMmJKM2JZMk5MS0FVY1k1WjlZMVplWFk2RmtJc0FLWWtkMG11eDl6QTZVUXVCRjgtMnZjdmYyUENUWWNnajJDYzNUOEZiZ1NlSzhsdlBLVzdEYS1RSzlud3k2MzZXWU9ZY3RTN1BzTFZGTnVTdk8wMzU4ZVdOMFJzVkQzSGtkeU1YeVJvcmtac2Znd9IBsgFBVV95cUxPS3FwZGZUNG00bnZGUUR3OUVDVXBqU0lCTHhwZmxFQ1ZKaGh2Yl9FTmxxTjhndGNFUldVSUc4WVVoSXc1MTU4ZXBHa2tDeTVHRHlfX214LVliUUtfcTVYcWUwRWJoc3ZjeG5MeENmU0MyOFlCVXBuOXUwcTdRdjduQ1prVVZmNkVtRHNPdzAydWlRN0NJN1hzX0ViczNhVDBuOW11NWZFME1tZXF4cmFDU3ZR?oc=5",
-          "published_kst": "2026-11-27T14:50:00+09:00"
+          "title": "\"현대차 70만원일 때 더 팔걸\"…김구라도 '한숨' 쉰 이유",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uU09mNC1yYkxYdlJ2LVl1eWJPbUtHTGdqYVB3Tk1YWUFsQzlQa3hiTXYxd1huNjdfYWJzdTBqc0hQX0J0UlljY05hUXNNNDBCY3dzbXZEM2oxQQ?oc=5",
+          "published_kst": "2026-11-28T08:44:26+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "소비자연맹 “배달앱 입점 음식점 68.9% 이중 가격…포장에 배달가 적용하기도”",
+      "rep_title": "한미약품 최인영 부사장 '국민훈장 목련장' 수훈",
       "items": [
         {
-          "title": "소비자연맹 “배달앱 입점 음식점 68.9% 이중 가격…포장에 배달가 적용하기도”",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84SnJRZ1M5NVFYUG1FLUxFQzNScXQ1QkdMbW1qekNOQ0l0cEJENjE1LWNESFc1SmExYTdVd2x4ci02Y2UxLWRTS3ptblhpeFlmeUJscTlyWkNVWFE?oc=5",
-          "published_kst": "2026-11-27T13:50:00+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "머스크, 미국 어린이들에게 ‘매년’ 스페이스X 1주씩 쏜다 [지금뉴스]",
-      "items": [
-        {
-          "title": "머스크, 미국 어린이들에게 ‘매년’ 스페이스X 1주씩 쏜다 [지금뉴스]",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TdEFtOGZ0RGhaZklJTUpncUNKT2YzMWNkZmdKLS1pZWFkX3hDWnE5dzRYZUxFeEI4OW95N3FhY2pCV1dsS3VIQVJrVG1hYjhCTF9vNVAyUEV0SEk?oc=5",
-          "published_kst": "2026-11-27T13:47:00+09:00"
+          "title": "한미약품 최인영 부사장 '국민훈장 목련장' 수훈",
+          "source": "MEDI:GATE NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12eHlIVmxfV0Fsd2ZkMDcwTnJPdkdrZXJmdV9rWmVpSW5sNTAyZy1fTEU4dlhzQ1gwTHhnZE5ZMUh0QW9tXzl6YVd6bDVFOV9zdUh6ZFhJaw?oc=5",
+          "published_kst": "2026-11-28T08:31:00+09:00"
         }
       ],
       "score": 1.5
