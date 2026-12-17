@@ -1,231 +1,243 @@
 {
-  "date_kst": "2026-12-15",
-  "generated_at_kst": "2026-12-16T18:54:34.537890+09:00",
+  "date_kst": "2026-12-16",
+  "generated_at_kst": "2026-12-17T11:36:46.239007+09:00",
   "clusters": [
     {
-      "rep_title": "올해 성장률 고작 2%인데…'서학개미 어쩌나' S&P500 목표치 줄하향",
+      "rep_title": "마이크론·애플, 美 메모리 반도체 생산 협력…85억달러 규모 계약",
       "items": [
         {
-          "title": "올해 성장률 고작 2%인데…'서학개미 어쩌나' S&P500 목표치 줄하향",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lQmtKTmt6M0pfUnowQ2VOMnNWaG9kXzJCeU5Fbk5uaVhoRVltaVdZWmQ3UnFXNHpJM24yY3dMZVFYUWtxTmxfYU5BYk02V3F0aTZFRk1hUkFIOTVKQ1VTU01zSzEybGRB0gFuQVVfeXFMTlI2Ym5xam1YU29nVEg2cGFDOVA5bFZMWlZVakQzZnJXNkc0T3dvdW52a2VEeGt1dU5lLTcwWXBqYjNaQnpreVZTVl9wRTV5SVZGX2t5OGNEckxMelhFLUtJaV9ablNOSzlTS004NFE?oc=5",
-          "published_kst": "2026-12-15T22:31:09+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "빨래 더미 속 5천만 원 현금다발…고액체납자 914명 추적했더니",
-      "items": [
-        {
-          "title": "빨래 더미 속 5천만 원 현금다발…고액체납자 914명 추적했더니",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UeEJiT2dpS2NZcHBrcHJfLVA0dl8tN0JkQ3hKYVM0czZkbS1oNVNXYVVfWFU4bEozaGhDOXphU0JhcjIwUjlUdEd6ZzRPWVZJTzBDUXJwTmk1OGdWaFNPbjMtQ29nQQ?oc=5",
-          "published_kst": "2026-12-15T21:44:00+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "NASA·핵 시설도 뚫렸다…\"AI 재앙 온다\" 터져 나온 경고",
-      "items": [
-        {
-          "title": "NASA·핵 시설도 뚫렸다…\"AI 재앙 온다\" 터져 나온 경고",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qOVlDS1JUdUFOTFpoVVN0YTdXcDFnNjZraFBSZGJFakFLOGU4Q3RiTkJhclZnRDVWUnJxbVlKTWVSQjNBc2hNM21kR3ZnSUN2U2NSTg?oc=5",
-          "published_kst": "2026-12-15T20:13:00+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "[단독] ‘국가중요시설’ 공항 지키는 곳도 뚫렸다…‘보안’ 비상",
-      "items": [
-        {
-          "title": "[단독] ‘국가중요시설’ 공항 지키는 곳도 뚫렸다…‘보안’ 비상",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1za1ZxV2pDQXdsRE5UcnFlbjJJdGFhNTVUNGVrcGMxZG0xWGdXTEJwb0NOS1J1Rk5rT0hkd3BYNFd5U0JPdmdpbTdPaUJTWkZxRHc2dg?oc=5",
-          "published_kst": "2026-12-15T19:54:00+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "내년 서울 단독주택 공시가 5.45% 오른다…성동구 9% 급등",
-      "items": [
-        {
-          "title": "내년 서울 단독주택 공시가 5.45% 오른다…성동구 9% 급등",
-          "source": "한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPZmRLdG10RDZZb0lYWF9qVTdsejVuSkw5ZExPUUlmWUczRDVXVk4tdldWdEp2RzIwd21lWXFfR1h6RVBkSU1xdDE0Mm9oUEhvRmxEY0RLR3lwWnJXMWpWR2ZvYi03bVg3?oc=5",
-          "published_kst": "2026-12-15T19:43:00+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "최태원, 20년전부터 '韓日 경제블록' 구상…日 직접 투자로 실행 나설 듯",
-      "items": [
-        {
-          "title": "최태원, 20년전부터 '韓日 경제블록' 구상…日 직접 투자로 실행 나설 듯",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Ymc0TThZaVJ6M1lKUnhUNHZXZWM1bEI5Ull5cEJoc3lKNlY4WGE0Y1pDNGRLSGN4ekdhdl9haU5CcUZ6RE9xWDVmeUFWNk83VUVHZFZQSDZTdw?oc=5",
-          "published_kst": "2026-12-15T17:58:24+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "[단독] 보조금에 도로·용수까지…SK 'TSMC급 혜택' 받을까",
-      "items": [
-        {
-          "title": "[단독] 보조금에 도로·용수까지…SK 'TSMC급 혜택' 받을까",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEQVJXXzByR0J2VFFVbUJIcTg1WWpwMzA2OS1JWVoxd0ZjNlN4bnBMUFNmYTlScVNRWTQ2TDNnWjdwUGJCdXhiZ0NaTTNVMmFtNXJGYkFIVXhBdw?oc=5",
-          "published_kst": "2026-12-15T17:47:06+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "엔비디아, 아마존에 AI 칩 1년 외상 줬다",
-      "items": [
-        {
-          "title": "엔비디아, 아마존에 AI 칩 1년 외상 줬다",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOUhRSWdNZ1Y0Qm1JNEhUcUNUb3VXME9qVHRIX2lYX0daWkZ6al9mdjlwLWFSNDY4R2dQbVRzNTZOSExOcF90cnlyY1NuMXYtMmVaU200akVEN3dKcXQydnRWdXdVMDNobTVOa2stNlVmeHlUUEl1emd6UkVNSXFwcldoTQ?oc=5",
-          "published_kst": "2026-12-15T17:26:18+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "아스트라제네카, 16조원에 美 비만약 개발사 리듬 인수 확정",
-      "items": [
-        {
-          "title": "아스트라제네카, 16조원에 美 비만약 개발사 리듬 인수 확정",
-          "source": "IT조선",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUdmdKclZsS203QnMxS3kwYmxpSlVJc1BZd3pteFl2MEN6eExCbE55bVpvb2w3aXhxOEp3OE9GWGViQTFVNzVWWjR0MDIyWVE4YzZEdWttUFBPSXVjSm5ZaUktV1V5RnpTOExtMEdyMFjSAXRBVV95cUxPN2pwNm54RjhhV1R2YzFOZnplWElKVHVuREh5VC1aMTNxT0FVcUgwcjlMUXNDNUFibUVjR0NEeEhGc2FYTXVLZVQwSlYwY1Z2S2xiNzlxM2JzLWlUTlVJdmdhcXNQZEt2MzFETkh3UElocVJTTw?oc=5",
-          "published_kst": "2026-12-15T17:03:49+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "유가·환율 떨어져도 물가 불안…내년엔 정부 정책 효과도 약해진다",
-      "items": [
-        {
-          "title": "유가·환율 떨어져도 물가 불안…내년엔 정부 정책 효과도 약해진다",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RY0oxVWVnUlNxV1JJUU5pa1pEOUhQV1BOS0FGZlVXU3NPTlFaVHc2bWZ0V2N5aVNuckxjdnFRUkRYZVNLTWJCbElmY01GVnYyNDdSVXIwWHFMSndPbkNWY2dmQkFNeTFDZnhN0gFwQVVfeXFMT1VvRXhKTkx0VW9yVEVZSFdKS2cxMERHUkNHQjJWdDJGR0NkZURRaUpNOFlzUUJQT0kyU1JLdW5DTmxTOG5JbmZYb1lzUGxWSmtmWnhpSmZreE16Rnc5c3RURFpYZXd5VEpxNWtvUF9mWg?oc=5",
-          "published_kst": "2026-12-15T16:29:52+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "라이브네이션, 고양 아레나 공사 4년 만에 재개…2032년 준공",
-      "items": [
-        {
-          "title": "라이브네이션, 고양 아레나 공사 4년 만에 재개…2032년 준공",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTZHRFVmeW9Kb25qSVJFcW1najFid09vQWtvdFJxeGI0am8tYWxIblhiRWlXZkdtb1ZSTm9idmsxcU1zNURwSUpMemhJZDFvOGE2S0ItOU5LSDJrRDlJNFZXVlJUQk9sdXZfa0t6UVJRT3AwY1pHQVhyWVc5YWQ4UXJSZ1dxZXlSeFI1UUc2eWw?oc=5",
-          "published_kst": "2026-12-15T15:09:51+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "서울 토허 신청 26.8% 급감…강남 꺾이고 강북은 버텼다",
-      "items": [
-        {
-          "title": "서울 토허 신청 26.8% 급감…강남 꺾이고 강북은 버텼다",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NbDZxTnRjMG83cTk5Y3pYcGFPVVRSRDRlbzNjeF9ON2FscDhXdmwxOFRsWktJdVVFODVaNlhuMXpqSzVVbGpBTW1sdzlid3RaMUFEWXhoZnU?oc=5",
-          "published_kst": "2026-12-15T13:23:17+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "숙련자 머릿속 지식을 AI로…SKAI가 그리는 미래 공장",
-      "items": [
-        {
-          "title": "숙련자 머릿속 지식을 AI로…SKAI가 그리는 미래 공장",
-          "source": "지디넷코리아",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jX2J0a0J3VU1pNXcxdzhjVDBTeFh5c1FxUmJZeHlfS3YzVmduR2tiVDZqY3RXUWt0QlJwMktwaTZxcjZ2ZHlteGtaNzhEeGFQczhRbEhB?oc=5",
-          "published_kst": "2026-12-15T12:00:07+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "\"AI 개발자들, 지구종말 걱정해 식량·무기 쟁여 지하생활\"",
-      "items": [
-        {
-          "title": "\"AI 개발자들, 지구종말 걱정해 식량·무기 쟁여 지하생활\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMVJURjFrRmdQa01tdllNVjZIVE9zNWxKMWRHX01SSTdkazNNcDZBRlVuNUw5eTVJTGlxQWl6WTE1V2FBdFhvam13bzlXOUg5TE5FUkU1UERBZGvSAWBBVV95cUxNczNkY0VnSWR6RDlHTHFvQmZrUV9KWldHbHV1WXVZd3FYblBPUENGRFA5ZmdUaHBnNktpWjlNQ0MzYjg0eERNNWIyZXVlMTNNbEE0aEZZOHRuR1RicURGY3Q?oc=5",
-          "published_kst": "2026-12-15T11:38:45+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "글로벌 AI 악용 해킹 공격에 사이버 위기경보 ‘관심’ → ‘주의’",
-      "items": [
-        {
-          "title": "글로벌 AI 악용 해킹 공격에 사이버 위기경보 ‘관심’ → ‘주의’",
-          "source": "보안뉴스",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PbGZ4a3ZiTFU5OU5nc0VNNGVPaUJ3YnBBNTgtQWlsT01zNkl3UnM4M1dFTDBjTmNGbDM0TjFJMlcwaXpsMkwydUFYR2x2TGJ4WFg4MWFmU1VLal8zUzlnemIzMHp0Q09FdWk4?oc=5",
-          "published_kst": "2026-12-15T09:24:09+09:00"
-        }
-      ],
-      "score": 1.5
-    },
-    {
-      "rep_title": "사상 최대 반도체 수출에도 '피크아웃' 논란…2018년과 다른 점은",
-      "items": [
-        {
-          "title": "사상 최대 반도체 수출에도 '피크아웃' 논란…2018년과 다른 점은",
+          "title": "마이크론·애플, 美 메모리 반도체 생산 협력…85억달러 규모 계약",
           "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZUDZVTlVPcXNzOEQ4ZGpPMlVLTlQ0ZG1yRzhMSGdtSG5KV0Z3bkQyU2dIaXJ3Y1d4LUpWYlFqNFVLaUNjTVdBOE9POEpRZ2tHOEJZWE9FZVlmZ25rNnBtb3FWSG52ZGVoUjdqQ1Q5Y00?oc=5",
-          "published_kst": "2026-12-15T08:36:12+09:00"
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00dEdSUEJDallWUVhDelVqTWE3T08zRmk4aXRrb3pINVdYT1dmVjM3eEJETWRQQnVRaHpHUFFYN3VtVTBLUzlaVkhpc0w0TnpzTTFKMGxkLTNIYnd4R0RxMnJWQTUzaEoxTzlEc0lXTm0?oc=5",
+          "published_kst": "2026-12-16T23:32:04+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "“60일 이내 식량·물·전기 마비 가능성 있다”…MS 사장의 경고, 왜?",
+      "rep_title": "초2 피아노 학원비도 공제될까?…올해 달라진 연말정산 혜택",
       "items": [
         {
-          "title": "“60일 이내 식량·물·전기 마비 가능성 있다”…MS 사장의 경고, 왜?",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jc3pnVWxhVFBWQlNPQ3J1blkzaFktUnR4T1p5UW90NnhVb2hVbWdzTjFBT0VfQzBGc1hMU3BzWW1XNGZPWUo3RHlPb2k3UU1COUE?oc=5",
-          "published_kst": "2026-12-15T08:14:12+09:00"
+          "title": "초2 피아노 학원비도 공제될까?…올해 달라진 연말정산 혜택",
+          "source": "대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45VFp2Y1RjTlJ5UTV1STROVlVNcXVEeDVqVGUzal9KdFdGcmVUVVdpU3d1OWdCQkdjeVNmaXBxMlhoMVVzZ1o1VUNvb000N3Q5UEpkUU9nTTRYRm83Q1FoWXJROWtBV1JYNXFZZw?oc=5",
+          "published_kst": "2026-12-16T21:21:04+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "트럼프, 對中 첨단 반도체 수출 통제에 \"매우 어려워\"",
+      "rep_title": "뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜·칩 밀반출 수사",
       "items": [
         {
-          "title": "트럼프, 對中 첨단 반도체 수출 통제에 \"매우 어려워\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xYkFKN0kyS1NaZGFxbF9Rd0VsSjV5cThXM25UT3ptQzlCZnF4X3l4cjBLR0UxbXRrZ29wclIzVVY3bTljdU50ZzViXzZlLXBxWXhObkctdkdzYUXSAWBBVV95cUxOb0RpRk1ncHJUUklrd0RtQkFfY3libU5vSXhiaVBOUmtBM240eUQyMFk4ZHhpd01TMUhWcVJTUC1jU05BN1ZkeU5qMFgyN054MUNRY3dIY0hGMXJYYTNPN1E?oc=5",
-          "published_kst": "2026-12-15T07:54:29+09:00"
+          "title": "뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜·칩 밀반출 수사",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUHE2Vmt5UXJXaGUyZUtJRkViSHFkQzVCMF9VWlhSWDNzUGM1bHdScjV5YmtuUnY5YURBdmx1WWUxMWlmU3VuWTc0aG5PUjBEM1EtV28xdEVUc0U1bFFWaExaU3RtLWs?oc=5",
+          "published_kst": "2026-12-16T20:54:00+09:00"
         }
       ],
       "score": 1.5
     },
     {
-      "rep_title": "‘스시자로’ 이어 ‘마라자로’",
+      "rep_title": "[단독] 화면 고장에 \"휴대전화 내비 쓰세요\"…‘가성비’ BYD의 민낯",
       "items": [
         {
-          "title": "‘스시자로’ 이어 ‘마라자로’",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXY5c3U1OXE5RXZObHdxSEo4VFpycHlIQjRnSWJGM0pMQjc4YXA2WnAxSUFzd1o1UDczMU9MQzl3WEFkV1BuOVdQSGVBRmVxbTJTS0hXVk5oZV80czBTTGZ6MmFFWnNOa2Y1ek01VkhGQW91U2V1Q1gzSjR4YnF4dXg3eTQ4OV95ZjFfdi02RQ?oc=5",
-          "published_kst": "2026-12-15T00:52:21+09:00"
+          "title": "[단독] 화면 고장에 \"휴대전화 내비 쓰세요\"…‘가성비’ BYD의 민낯",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoZ0MtS2pjOWlHVkd1YlVPTkQ0UXRJT25KeV94NEUwTjF6UTRxMzVDNkI5N29CdEU1azBsbVlpY1pNNHpMSzVBSW4wdjNWVXlrRWdmcQ?oc=5",
+          "published_kst": "2026-12-16T20:22:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "전국 땅값·집값 상승세 속 제주도만 나 홀로 하락",
+      "items": [
+        {
+          "title": "전국 땅값·집값 상승세 속 제주도만 나 홀로 하락",
+          "source": "헤드라인제주",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wbkpkMXU2Zk9SVjl6d3VNYm82TDMtbnU4cmJON05xcXpnMTdaRFF6eFk0eXFjalBYcHBDWW5tWWJHTFlMSlJpS01SSmJjaEc0bld1T0VxZk9tNjJNd1k4QUJLakZVMWt1bHpTMmM4SEFUM2c?oc=5",
+          "published_kst": "2026-12-16T19:33:04+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "국토부, 중국산 테슬라 FSD에 \"국내 도로환경 안전성 확보해야\"",
+      "items": [
+        {
+          "title": "국토부, 중국산 테슬라 FSD에 \"국내 도로환경 안전성 확보해야\"",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yMy1xYjJvNWFGSktlSWEyNG00T0pLa2x0ZktmNVVfVkRSTnNkZ0VmeEl4b3pOOVgxYXRvajNnSEd4YWxDOGRHWWk4WThoclFJLW95OVhiMFNRZ1VoT3ptV2J3MnFBR3BSRHVrdTN4ZVo5bXZMZUHSAXZBVV95cUxPMlZpT2FYUjl1ZXpGMW81WW1KM25wRDJJV09fa2lOa1dPR1RfZDdZcWNiNGZ1WVhOVjRPTlJfcm1zZk96VEFTWEtUYTJuMWY5VXNDWExmS182cy1UUUZIOUl2VzVwWWFyWExKaXl1Yk9jS0ZkNUdB?oc=5",
+          "published_kst": "2026-12-16T18:33:41+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "포스코홀딩스, 차기 회장 선임 절차 착수… 장인화 연임 도전 공식화",
+      "items": [
+        {
+          "title": "포스코홀딩스, 차기 회장 선임 절차 착수… 장인화 연임 도전 공식화",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmw5X0hORmZqalNkai13U1plY25icnFRaDZwc21wY3JxUjdWMy1Qc1NRbDdUeTk0ZDVfQXJPVHo0WlgtbldDczBmZzJNQXlBVjM4bW9OTHpoSlA0LURGSEVNYVZUbXE2b05pOXdTbTNvdjZVZGZPZmc1ZkRKZWMzY2FmcFXSAZgBQVVfeXFMTThhSVJUZ19faUMwM1A1bmJZVmJQQ0wxcW9tVU01ZVlCaV95VDl0RU8wS1U4U1o4QVRkeTRZMGVtSU9PRUNJYzd2bV9xT3lDVmMxX0hsLVVnUFZxdUJYMFdDNlRFeEdLR0t0ckhFeUZOYjhUanNLdENMM1NHUzMtSUpMbmJ6dWFFSURIY1ZGM3Q3NXF1WlR1QjM?oc=5",
+          "published_kst": "2026-12-16T17:31:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "\"신고해봐\" 떵떵댄 녹십자MS 김연근...노동장관 \"엄중히 인식\"",
+      "items": [
+        {
+          "title": "\"신고해봐\" 떵떵댄 녹십자MS 김연근...노동장관 \"엄중히 인식\"",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUOEpmR3lMczZZMFp6b2ZZX1NVU3pKeHZDQ2Ezc0xnSEVKRGJ1YlpEcGJybU41WThlM21LNU9IOUM2QS05YjZqTjdIZkJQYURFV1ZlR2htS2VMTG1HNnc?oc=5",
+          "published_kst": "2026-12-16T17:14:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "11월 취업자 9만 4000명 증가…'청년 쉬었음' 10개월 연속 ↓",
+      "items": [
+        {
+          "title": "11월 취업자 9만 4000명 증가…'청년 쉬었음' 10개월 연속 ↓",
+          "source": "대한민국 정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoNm1zTVphSjBtdVhUU0lwdUtQNVpOVEJpYlNhM3hMQmhtemFvY0F5YnZxemtuYUtLVDdkN3ppZnluRnRNRzNRLUtoRkJnZzE3U29wVzdqMGY5amtkcVJMMm5VaHk2OFVyQS1feg?oc=5",
+          "published_kst": "2026-12-16T17:12:49+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "코인 빚 2억 넘는데 “94% 탕감”?…개인회생 인증에 ‘발칵’",
+      "items": [
+        {
+          "title": "코인 빚 2억 넘는데 “94% 탕감”?…개인회생 인증에 ‘발칵’",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbzdzQW40NGZVRE9vZ1dvaE14TFN0UWtZOE1xdld1NHlYU25vR3RmM3hONGlQV2tHNDRTMWlRb1M2WGNYWmM1eVh5QkZiMTFnbHhLSlV6V08xaUJvU2VFQlpad3dVMURZVHB1VFVKOHdxeFFaWGZBQTUwdGdxVGRZWA?oc=5",
+          "published_kst": "2026-12-16T16:58:52+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "李대통령 \"'모두의 AI' 왜 개발하냐고? 독과점 후 과도한 이용료 요구하면?\"",
+      "items": [
+        {
+          "title": "李대통령 \"'모두의 AI' 왜 개발하냐고? 독과점 후 과도한 이용료 요구하면?\"",
+          "source": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YSE5tTEVYQVVQT3VvV2lmSTVrek9OeUpPdHZET3pLZkVKTGZTRWVzNGQ2M2VXRUswY2plMTAtNXNleHFaeUdBZ0F4d2ZMeE1CYS1IXzJoZllrV2s?oc=5",
+          "published_kst": "2026-12-16T16:19:21+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "최태원의 섬뜩한 경고 … \"반도체 의존 너무 커, 5년 내 60년 성장 신화 사라질 수도\"",
+      "items": [
+        {
+          "title": "최태원의 섬뜩한 경고 … \"반도체 의존 너무 커, 5년 내 60년 성장 신화 사라질 수도\"",
+          "source": "뉴데일리 경제",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85Zi1yM2pyY18yYlY4WEhvbXVFYjRGN3MtMFlrWXpGOXV4VHNkRWV4UndCS21kSUcwQVpWRlpPNHlic1ZzZEM4THpFOE91eHFnVVRmdUJTZGM0SFJNRkFxUERwTS14dDJFSW9kdWFlcngwV0hnaERNMVMwUdIBgAFBVV95cUxQUERJeUotemxNMUFYVXlNa3JkQ1lhTGd5N1hTdk9aeWVGbE04aGF5cS1mTW5fZURwem1ndkF0SGR5bEZDUjVRMHNmSm1mdnN0OTk2Zk1zbk5xWDduZ3VTOEpGcGNRZDBQYzhNYWdveVpva3d6Y0FKQ041SDJUbjZLUw?oc=5",
+          "published_kst": "2026-12-16T16:17:25+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "안방 AI 비서 시장, 외산에 내준 네카오… 추론·한국어 성능도 밀려",
+      "items": [
+        {
+          "title": "안방 AI 비서 시장, 외산에 내준 네카오… 추론·한국어 성능도 밀려",
+          "source": "IT조선",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95eWxGNWc3cmZ0RGhBM3hfMlotSlptaDVfa3ZNSHNPLU9tc2NBbXI3X3pDOUtNbEppdk9BWDZ0cHZZMldIRnFJSWRjdWJuRDNMcmhDZXVLVGdYdUI2dlhKY1dRbkZXV25DeHNHUUpXLUrSAXRBVV95cUxPdmItOTFrblNwTXppWjZGYmtFMnhPNGZCc1ZfVk56bEVHX0M5UEMzeTlXblIwdjFFNHVabHgwZjg3SnUzcHVZVkNhVEVhbXlpVVZoaEJLUXpDdi12SDc5ZG5zWXM4Z2ZFVXR3ODJWTnkzeENsUA?oc=5",
+          "published_kst": "2026-12-16T16:10:59+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "“연 70% 수익”에 빚냈는데…코인 사기에 평균 9200만원 날렸다",
+      "items": [
+        {
+          "title": "“연 70% 수익”에 빚냈는데…코인 사기에 평균 9200만원 날렸다",
+          "source": "서울신문",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnUThNQVJBSklTMmI0ODZpVTNjU3FvbU1LX1VHMmpuX2IyY0g5NVJIdTNqaVVpVDZDOXNRV1dueUxTM2g1dlB2N1pXNWVoMFhyZVdaZlVTb3lvWUtLaUNOamdGd1lXY3BLcnI4OUpOMA?oc=5",
+          "published_kst": "2026-12-16T16:05:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "금감원 부서장 22명 승진 인사…디지털금융보안국·민생특사경준비단 신설",
+      "items": [
+        {
+          "title": "금감원 부서장 22명 승진 인사…디지털금융보안국·민생특사경준비단 신설",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wNWhtTGdrdTZaY0pLM0ZrWFpUc0lFdktZZmw1WU5BZEk5OElVNDFWeU1DNVlXZ3JYQXBxQ1BXeG9DUDJKa0JFMFVERTNiMWxiR1Y2X01EYTJnUUdUcVlZVzI2cnJZQnBFYzhlVmdGbGo?oc=5",
+          "published_kst": "2026-12-16T15:00:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "크리스마스 앞두고 텅 빈 호주 슈퍼마켓…\"AI가 해킹 증가시켜\"",
+      "items": [
+        {
+          "title": "크리스마스 앞두고 텅 빈 호주 슈퍼마켓…\"AI가 해킹 증가시켜\"",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZWDVsakJtM3BvZllQbUdjLVV1bkp3c3hubEtadzgtSVVBT1U2NnpfRlFTOHZkZXl6YnJyYjYtY183Yk1YaV9BU19QdHVZcUNaM3dyYQ?oc=5",
+          "published_kst": "2026-12-16T14:43:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "서울 20억 집 세금, 해외 평균 절반 못 미쳐‥\"미국 시카고는 3.7배\"",
+      "items": [
+        {
+          "title": "서울 20억 집 세금, 해외 평균 절반 못 미쳐‥\"미국 시카고는 3.7배\"",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFTWpla2Fqd0VtUGdRWWcxSnNhMjI5V3JLZDktTTQ5RWJDbzhLMFh4NE5jbTFoMExGaEtMd0M3aDZ3M2FYUEpUN0dPejNrc0xZRENrNlFzVUNtTmFWdVpTTV91LVZsaVM4WG91ckc2ZDZDUXc5cnfSAXZBVV95cUxNX2NXbTZrRFJMOTZKRlNBcTZyTHd4Y2o5UzV1RkkxR3loc0piNWowd2l5MUNpVXotSVFmZzE2bkJtbmV3aWY2NDN5a2JNUlNJMWRlSm04V0dTRzlCbThBXy1Kd3dQa2RzUEFGSllpNTlUUmg5YXFn?oc=5",
+          "published_kst": "2026-12-16T14:39:25+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "\"1등 ETF는 안전하겠지\" 믿고 산 개미, 6개월새 '반토막'...왜?",
+      "items": [
+        {
+          "title": "\"1등 ETF는 안전하겠지\" 믿고 산 개미, 6개월새 '반토막'...왜?",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NN2ZXTzRMQ1NIcVNfSmlScDhzOHU2SkcxMElxU3NMS2dPS2h1ZFNZM3EyWHlpX1dNSzhuQ2FvZzIydXI3VjRkTGhiMUFuampvX3M2MmVpMFcwOUJzZERrdmpsUVN2NUVy0gFuQVVfeXFMT3JNSGRDbjNpek10WnhyREY1Nlk0cVZiUkZNZ25tT2IwdEoxOTZwRFRrTnF3RzdhWVpFaHRCdTdlNDBSY1dTTnc2TW1NTTdMVlRTSmZ3STMtM0Fvcmk5VXdFckRjSVotckRrZlhTdUE?oc=5",
+          "published_kst": "2026-12-16T14:37:26+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
+      "items": [
+        {
+          "title": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2d1RTZBR0l2V3ZZRUM1TkJCSGxHcmg0QS1SS2poWUc4NEFLdWk2ZnJfdzNkRmxUNDRtVHVyX3p4Vm5VMFFNd0Jsa2t5a1ZMajFyYm83anZqQkFtZDhqR1ZTNFRQVTg4RFhBRHE1dzJQUnBINjljLWliLWFQd0RmT1p3?oc=5",
+          "published_kst": "2026-12-16T14:36:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "삼성전자 DX 임원 전원 연봉 동결…흑자 전환 총력",
+      "items": [
+        {
+          "title": "삼성전자 DX 임원 전원 연봉 동결…흑자 전환 총력",
+          "source": "IT조선",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vVmp2ZmZXSTJUNFZJc2E1akJZemRTb1d6N1VkY3RBc183Qk5nV2tiSlFIVHZ2cjFhdDRRdF9nMlZ1Qi1mRno4Zk8tcTl5UXdqcmZxV09NRUhjeDRuUXQ3cUQ1LS11LWt1bjBiMjVSYULSAXRBVV95cUxPWXQxWlM2Q1lXNFBDQ2lzM1RQX2xOWXBqQThzUlk4Tmp1SHBfVWxBbFNUUW9wMGlYWjZkYld1aHZfM3VnZFFnUjBEQ3puZmJvTnlnU2JZcS1fY0Y1djZMUU5SMGloN0tmMm9nUWpJenZ3cG1pSw?oc=5",
+          "published_kst": "2026-12-16T14:35:31+09:00"
         }
       ],
       "score": 1.5
