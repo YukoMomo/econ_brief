@@ -1,5 +1,246 @@
 {
-  "date_kst": "2026-12-30",
-  "generated_at_kst": "2026-12-31T11:51:58.075895+09:00",
-  "clusters": []
+  "date_kst": "2026-12-31",
+  "generated_at_kst": "2027-01-01T11:58:20.794092+09:00",
+  "clusters": [
+    {
+      "rep_title": "CDMO 규제지원법 오늘 시행…수출제조업·원료인증 도입",
+      "items": [
+        {
+          "title": "CDMO 규제지원법 오늘 시행…수출제조업·원료인증 도입",
+          "source": "데일리팜",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41enlHR2lMVGowcDhHU0NSQW5BWHBJTWdvSWpQeFJDNzJ5UlptcWRwQi02TmphekZVck9QM1B2ekp0Mnh4NWo5Si1PdmZKc0Vo?oc=5",
+          "published_kst": "2026-12-31T22:25:09+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "저커버그가 영입한 ‘29살 천재’ 메타 AI 수장 “인간은 저능아” 막말 논란",
+      "items": [
+        {
+          "title": "저커버그가 영입한 ‘29살 천재’ 메타 AI 수장 “인간은 저능아” 막말 논란",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWUN2UEdUX2tXSFJHZjlfZE94TnBKR3dLVktRTEJpZ2dxNHhMZDVtQnpzcVpzRW5UNGRlWWdpc21SMm9UY0s2cjRJWFlNMzhNamlDSXZNOU5VekVkYXdJNjliUGphaVNRWG91a21Pd1JWbF9TdmMwNHNkQTRDNXpqb09B?oc=5",
+          "published_kst": "2026-12-31T22:11:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "\"2027년 어떨 것 같아?\" AI에 물었더니…‘18개 사건’ 예측",
+      "items": [
+        {
+          "title": "\"2027년 어떨 것 같아?\" AI에 물었더니…‘18개 사건’ 예측",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1OHJzZDdnWENVYWJIM0dIbU9VUW9DTDdYX29XTmpUM2NTc3pXMG5qSWVwTjZKcVB4NWc3dEc0RjVnSDd3dWY4cy0wMjMtN0dFMXgxNA?oc=5",
+          "published_kst": "2026-12-31T21:06:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "서울 아파트값 5주 연속 하락…전셋값도 99주 만에 상승 멈췄다",
+      "items": [
+        {
+          "title": "서울 아파트값 5주 연속 하락…전셋값도 99주 만에 상승 멈췄다",
+          "source": "KBC광주방송",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jcV9GU0xCZ3hlRHZDNDdHakpuSnhPNl9TUXRLY2M0bEJVbFdXcmplWjZ1c25BYkhDWkFXYl9wNFJGZThHWVVRVk4wQWxfUzVCdkp5NDV1MThaaVNDUmsteWJB?oc=5",
+          "published_kst": "2026-12-31T20:40:02+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "‘이삭 알바’ 이순채, 첫 광고…내용은 ‘본사의 감사 편지’였다",
+      "items": [
+        {
+          "title": "‘이삭 알바’ 이순채, 첫 광고…내용은 ‘본사의 감사 편지’였다",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YendkNExRZTJYOUYyajBnODhsVjVYU2xkemViSWtMRGxHOFRtNW13eDJaVHpOeC1ldnFER3RYeElTaVZLMlEzZEl4NWF5ZTFuMFh3WWRDQmdXbmJGd3B1SG1wMUViWGpNVkgyZE1BQ21wUQ?oc=5",
+          "published_kst": "2026-12-31T20:12:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "강남불패 깨진 2026년...외곽·전셋값은 뛰었다",
+      "items": [
+        {
+          "title": "강남불패 깨진 2026년...외곽·전셋값은 뛰었다",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iQm01QXVxSW1PNHRIYUtzaDI3d2ZnazNSQ1ZLd0dfVnNpSEZOVmI5S0hacFNkSVo2SlRLRzk2S1NqbWZzS0Q2cVNaTEZoWF9wakc3ZUctcEdVbHVJcFE?oc=5",
+          "published_kst": "2026-12-31T18:58:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "[채권-마감] 국고 3년 3.511%로 마감…1년 새 55.8bp↑",
+      "items": [
+        {
+          "title": "[채권-마감] 국고 3년 3.511%로 마감…1년 새 55.8bp↑",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04Y3JmN1FJc1l1Z2tkbWs2NVBDckJRaG1Td2tTZk9EZGxhZkl1SjJJOXpfMzNjcGhxY2hkNDByQU1nZjhXUlE3cGxwdjhTd3FOWVdQVTdKRGJTaGx2cUZaRnViejVhb1hqYTFGNkF1Xzg?oc=5",
+          "published_kst": "2026-12-31T18:43:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "\"변호사 목소리 믿고 1350억 송금\"…감쪽같이 속더니 결국",
+      "items": [
+        {
+          "title": "\"변호사 목소리 믿고 1350억 송금\"…감쪽같이 속더니 결국",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTXdpbEVrRlFuZk16ajlXbFE5a2pZZGR2ZExDTVFZcnRtY05ycVRQOVFDeUNFRV9GTnMtSlMyYjJyNElINC1JdVlxQ3VXemozdzZOUHJKdEtKZw?oc=5",
+          "published_kst": "2026-12-31T17:24:19+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "새해 15%, 내후년엔 30%…트럼프 기습 관세에 시장 '발칵'",
+      "items": [
+        {
+          "title": "새해 15%, 내후년엔 30%…트럼프 기습 관세에 시장 '발칵'",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ic2VDS1pJb2V3WmV2T1NaZzdwb0ZoeFpDdnRocS1yb0t2N0g0SHFyTENUczVHNEg5eTJtNmsxWkh5dzllUFJJdHlmTW44aG4yV0QxUkJjUnJGQQ?oc=5",
+          "published_kst": "2026-12-31T17:11:25+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+      "items": [
+        {
+          "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50eXJ6aXdIZ0NreHo2cmtvQ3VCZmNvNkdib1U3d2p1VVNCWDJQRFZNQWdrUVB5cld3dktKVXdnc2dyd2FnenNrcjFWYml1czdld0g2ZXNIZVlCUQ?oc=5",
+          "published_kst": "2026-12-31T16:39:54+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "AI가 일하고 소비하고 해킹하는 시대 … 통제권, 최대 화두로",
+      "items": [
+        {
+          "title": "AI가 일하고 소비하고 해킹하는 시대 … 통제권, 최대 화두로",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UQWxOT2ZSZ2lBWEJDaC1oU1dSMnBoN0V5LW1sZVNtbzJjNVNvWlhYTEdRNk05RmlmZEZRNmhEZkRlQlh6ZGtZOGprTGZPUQ?oc=5",
+          "published_kst": "2026-12-31T16:29:57+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "햇반 한 개도 부담스럽다니…한국인 밥상에 무슨 일이?",
+      "items": [
+        {
+          "title": "햇반 한 개도 부담스럽다니…한국인 밥상에 무슨 일이?",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yRDAteTVfNVdFOE9YTEpVanZZY2MzMlhwWjBDd2l4ZDB3Y0FfT3NsaE5kMDlSejhHNDZLNmFvWllJOVF1YmRhTUtwdmx6eTU0bmpJMTRkWVdKZw?oc=5",
+          "published_kst": "2026-12-31T16:29:10+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "이자·배당 전액 비과세 ISA 출시 … 혼인신고땐 100만원 축하금",
+      "items": [
+        {
+          "title": "이자·배당 전액 비과세 ISA 출시 … 혼인신고땐 100만원 축하금",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DYlpTTXlicHE4bkc0eWZybUNDSE5kSFluaUtzYTVJaHY4eWNyWFFmU2VPOUdITFZBODhRR1g3SnlmaVpWR3JTMjF6QVpvaF9RLWJUNg?oc=5",
+          "published_kst": "2026-12-31T16:28:05+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "MS AI 수장 \"내년 생명과학 10년치 전진\"…AI 통제력 상실도 경고",
+      "items": [
+        {
+          "title": "MS AI 수장 \"내년 생명과학 10년치 전진\"…AI 통제력 상실도 경고",
+          "source": "DongA Science",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42RExhRkdaLVFKQWcxd19LM2VmZzY5SU9Od1JBNHY3cGtkTXl0dkVpNXNVSzNBa2hFczJCLWVKeUZYZWVTM1VDTUllQmlRcXJGNXgzdQ?oc=5",
+          "published_kst": "2026-12-31T15:45:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "새해, 은행들 대출 빗장 연다…신용대출 한도 1억→연소득",
+      "items": [
+        {
+          "title": "새해, 은행들 대출 빗장 연다…신용대출 한도 1억→연소득",
+          "source": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iclZrLThsWWkzcVN5Q2FTLURmSmRBdFMtb2tZT3JOVU5DRmZaLUR6UVE3SlBUZjZhdkQ2b0JiU1daQU44TjdNamlJbU1CSExzSDVENlpyMThvZUVic3JSNTgzZ25ZaGs?oc=5",
+          "published_kst": "2026-12-31T15:37:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "원·달러 환율, 7.1원 내린 1325.9원으로 마무리… 2주 만에 최저",
+      "items": [
+        {
+          "title": "원·달러 환율, 7.1원 내린 1325.9원으로 마무리… 2주 만에 최저",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3JRa2dsLWFmQVhmcXRFdWRUb3pTaVk5b21lU2ZGZ1FOSmh3LVg0VUp0UlktTDNvd3NISk56UTktZERZOGFhTFhjOFU2dGFYZ19yMFBnMGFmNnVBaVpsQjhfZVpCbFlIU0xWT3E5SzhibElHd09WQTY1LTNWLVkwV1owX2hkd9IBmgFBVV95cUxNWXZqWXZ3Qk9DcjZzZVNTUlQ5ZVJfdHZEYnFGZlY0OTVKRG5WS2tHMjFGTE5aWFh3TnhXVElHbkkxbXA1WFY3Tm5rczMxYklXU0U5Szgwbl9LMlR5TUxnbmEyZl83dFNVZlE2eHE4eDJRcGtzU01NNzlWUDNHS2JlM0kzeGlVdF91MERuWVlJVzI2Vk15dndaaW93?oc=5",
+          "published_kst": "2026-12-31T15:36:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "네이버·두나무, 소송전 가나…공정위가 든 선례도 뒤집혔다",
+      "items": [
+        {
+          "title": "네이버·두나무, 소송전 가나…공정위가 든 선례도 뒤집혔다",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR0NsSnRpenJXZkVGMmE1aUNyMVRjXzBBbXRhYWJMSm1aV3Jsa0JneHVyUldIUHRPQUNjQmJ2TjZmdkNXNVJKS0J3dXM2RlJ4Zkh2ZFZyclFhNnJNbDV1VDFvaVFyY01yN3hSY3BsSUxZdFI0SjByZG5VcWpZVmd0dTE5Zw?oc=5",
+          "published_kst": "2026-12-31T15:18:00+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "눈발 속 광화문 1만명 집결… 한은·예보 등 \"지방 이전 철회하라\"",
+      "items": [
+        {
+          "title": "눈발 속 광화문 1만명 집결… 한은·예보 등 \"지방 이전 철회하라\"",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZkQtUHRyZHNGTlZ2OUYtNUJrdGZuQS16RGdOdmJnQ1Exd1NLdWNVMHJPUXA5ZkVHdExLWlNEdmhFVDNLMUdjVTdXOTltWWlyd3Jzb09fZnFITDVSeVlmYnBzdU5VcC1wRDZ1eHJ4SlhJeU56UGNBLXJxdUxFRE5IRWNNSHU4OGlqYVhSNXZn?oc=5",
+          "published_kst": "2026-12-31T15:16:45+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "중, 美 반도체 수출통제에 단계적 보복…“희토류 유일 카드 아냐”",
+      "items": [
+        {
+          "title": "중, 美 반도체 수출통제에 단계적 보복…“희토류 유일 카드 아냐”",
+          "source": "서울신문",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DdnROZ2ZzN1FxS0lRcmtYQ3ZKSGRLUUx0Z2hPSzkxUjJqN05mLVJmaXhvdG02U2FIZFNGc0ZoMkQzb3dBYjFwYjJpaDhsa2QzdXVyTHpBendTVFd3WFdoeVFLRjlSWk1MalNIemhyeU5fTnFyUURj?oc=5",
+          "published_kst": "2026-12-31T15:12:33+09:00"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "rep_title": "[단독] 앤트로픽 클로드, 한국만 기기정보 수집 제외? 개보위 확인 나섰다",
+      "items": [
+        {
+          "title": "[단독] 앤트로픽 클로드, 한국만 기기정보 수집 제외? 개보위 확인 나섰다",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VaVNSal9EZGNnSVgtQklJTWhRZ0o1YzZPdkZvTjUzZzAwbUtDT2dLY2t2M0Y1YmduNHRnNzdqc0FzQ3Z2TVFnZzI2UzRWZjAxbWgyWDRjQkNYZ21keVlFbkNGdDNRcWvSAWxBVV95cUxOTjZKUnEzV0dKWkhTUldTV2lFVGtYRFNpcVZsNXlHanltSlp5ZkFFWFZfaUJnUGtJd09RT0Y3OXpISzI3VGxPUmpOUzJkVWJBTTNrZEZUZlctVGhOUlZXOUdGVWRRY1NSVGlUSzM?oc=5",
+          "published_kst": "2026-12-31T14:51:10+09:00"
+        }
+      ],
+      "score": 1.5
+    }
+  ]
 }
